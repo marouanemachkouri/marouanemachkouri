@@ -1,0 +1,129 @@
+{
+  "username": "marouanemachkouri",
+  "headerName": "MAROUANE",
+  "role": "Informatics teacher · Python, HTML, bureautique",
+  "location": "Casablanca, Morocco",
+  "about": [
+    {
+      "message": "teach informatics in Casablanca: HTML, CSS, Python",
+      "date": "2026-12-18"
+    },
+    {
+      "message": "build classroom tools: quizzes, gradebooks, lesson pages",
+      "date": "2026-03-26"
+    },
+    {
+      "message": "write Python lessons for my students, French + Darija",
+      "date": "2025-12-30"
+    },
+    {
+      "message": "started here",
+      "date": "2021-03-30"
+    }
+  ],
+  "stack": [
+    {
+      "name": "Python",
+      "icon": "python"
+    },
+    {
+      "name": "JavaScript",
+      "icon": "javascript"
+    },
+    {
+      "name": "HTML",
+      "icon": "html5"
+    },
+    {
+      "name": "CSS",
+      "icon": "css3"
+    },
+    {
+      "name": "Java",
+      "icon": "draw:coffee"
+    },
+    {
+      "name": "Excel",
+      "icon": "draw:table"
+    },
+    {
+      "name": "Git",
+      "icon": "git"
+    },
+    {
+      "name": "GitHub",
+      "icon": "github"
+    }
+  ],
+  "projects": [
+    {
+      "name": "marouanemachkourinfo",
+      "url": "https://github.com/marouanemachkouri/marouanemachkourinfo",
+      "description": "QCM bureautique with a teacher gradebook",
+      "language": "HTML",
+      "tags": [
+        "quiz",
+        "bureautique",
+        "teacher"
+      ]
+    },
+    {
+      "name": "Fib",
+      "url": "https://github.com/marouanemachkouri/Fib",
+      "description": "Spring Boot service with JPA and MySQL",
+      "language": "Java",
+      "tags": [
+        "spring-boot",
+        "jpa",
+        "mysql"
+      ]
+    },
+    {
+      "name": "Controlinfo",
+      "url": "https://github.com/marouanemachkouri/Controlinfo",
+      "description": "Controle info",
+      "language": "",
+      "tags": [
+        "informatique"
+      ]
+    },
+    {
+      "name": "employeemanager",
+      "url": "https://github.com/marouanemachkouri/employeemanager",
+      "description": "employee manager",
+      "language": "",
+      "tags": [
+        "crud"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/marouanemachkouri",
+      "icon": "github"
+    },
+    {
+      "label": "Repositories",
+      "url": "https://github.com/marouanemachkouri?tab=repositories",
+      "icon": "git"
+    },
+    {
+      "label": "Python course",
+      "url": "https://kooding.netlify.app",
+      "icon": "netlify"
+    },
+    {
+      "label": "Email",
+      "url": "mailto:mar6mach@gmail.com",
+      "icon": "gmail"
+    }
+  ],
+  "show": [
+    "header",
+    "about",
+    "stack",
+    "links",
+    "footer"
+  ]
+}
